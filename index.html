@@ -1,0 +1,1436 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Cabinet Dermatologie Saint Georges — Expert Dermatology Care in Paris</title>
+<meta name="description" content="Personalized dermatological treatments at 47 Rue Saint-Georges, 75009 Paris. Modern medical expertise and patient-focused care." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ivory:#fbf8f3;
+  --bone:#f3ede3;
+  --beige:#e8dfd0;
+  --beige-warm:#d8cab0;
+  --ink:#1a2230;
+  --ink-soft:#3b4556;
+  --blue:#2e4a6b;
+  --blue-deep:#1c3149;
+  --blue-pale:#e6ecf2;
+  --grey:#9ba3ad;
+  --grey-light:#d8d5cf;
+  --gold:#a98a4f;
+  --gold-soft:#c2a672;
+  --rule:rgba(26,34,48,.12);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:'Inter',-apple-system,sans-serif;
+  font-weight:300;
+  font-size:16px;
+  line-height:1.7;
+  color:var(--ink-soft);
+  background:var(--ivory);
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+h1,h2,h3,h4{
+  font-family:'Cormorant Garamond',serif;
+  font-weight:400;
+  color:var(--ink);
+  letter-spacing:-.01em;
+  line-height:1.15;
+}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1280px;margin:0 auto;padding:0 32px}
+
+/* Eyebrow label */
+.eyebrow{
+  font-family:'Inter',sans-serif;
+  font-size:11px;
+  font-weight:500;
+  letter-spacing:.32em;
+  text-transform:uppercase;
+  color:var(--gold);
+  display:inline-flex;
+  align-items:center;
+  gap:14px;
+}
+.eyebrow::before{
+  content:"";
+  width:32px;
+  height:1px;
+  background:var(--gold-soft);
+}
+
+/* ============ NAV ============ */
+.nav{
+  position:fixed;top:0;left:0;right:0;z-index:100;
+  padding:22px 0;
+  background:rgba(251,248,243,.88);
+  backdrop-filter:blur(14px);
+  -webkit-backdrop-filter:blur(14px);
+  border-bottom:1px solid transparent;
+  transition:border-color .4s ease, padding .4s ease;
+}
+.nav.scrolled{border-bottom-color:var(--rule);padding:16px 0}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;gap:32px}
+.logo{display:flex;align-items:center;gap:12px}
+.logo-mark{
+  width:38px;height:38px;border-radius:50%;
+  background:var(--blue);
+  display:flex;align-items:center;justify-content:center;
+  color:var(--ivory);
+  font-family:'Cormorant Garamond',serif;font-size:19px;font-style:italic;
+  letter-spacing:.02em;
+}
+.logo-text{
+  font-family:'Cormorant Garamond',serif;
+  font-size:18px;color:var(--ink);line-height:1.1;
+}
+.logo-text small{
+  display:block;
+  font-family:'Inter',sans-serif;
+  font-size:9.5px;font-weight:500;
+  letter-spacing:.28em;text-transform:uppercase;
+  color:var(--gold);margin-top:2px;
+}
+.nav-links{display:flex;gap:38px;list-style:none}
+.nav-links a{
+  font-size:13px;font-weight:400;color:var(--ink-soft);
+  letter-spacing:.04em;
+  position:relative;
+  transition:color .3s;
+}
+.nav-links a::after{
+  content:"";position:absolute;left:0;bottom:-6px;
+  width:0;height:1px;background:var(--gold);
+  transition:width .35s ease;
+}
+.nav-links a:hover{color:var(--ink)}
+.nav-links a:hover::after{width:100%}
+.nav-cta{
+  padding:11px 22px;
+  border:1px solid var(--ink);
+  background:var(--ink);color:var(--ivory);
+  font-size:12px;font-weight:500;letter-spacing:.12em;
+  text-transform:uppercase;
+  border-radius:2px;
+  transition:all .3s ease;
+  cursor:pointer;
+}
+.nav-cta:hover{background:transparent;color:var(--ink)}
+.menu-toggle{display:none;background:none;border:none;cursor:pointer;padding:8px}
+.menu-toggle span{display:block;width:24px;height:1.5px;background:var(--ink);margin:5px 0;transition:.3s}
+
+/* ============ HERO ============ */
+.hero{
+  position:relative;
+  min-height:100vh;
+  padding:140px 0 80px;
+  display:flex;align-items:center;
+  background:linear-gradient(180deg,var(--ivory) 0%, var(--bone) 100%);
+  overflow:hidden;
+}
+.hero::before{
+  content:"";
+  position:absolute;top:0;right:0;width:42%;height:100%;
+  background:var(--beige);
+  opacity:.45;
+  z-index:0;
+}
+.hero-grid{
+  position:relative;z-index:2;
+  display:grid;grid-template-columns:1.05fr .95fr;
+  gap:80px;align-items:center;
+}
+.hero-text .eyebrow{margin-bottom:32px;animation:fadeUp 1s .1s both}
+.hero h1{
+  font-size:clamp(48px,6vw,82px);
+  font-weight:300;
+  margin-bottom:32px;
+  animation:fadeUp 1s .25s both;
+}
+.hero h1 em{
+  font-style:italic;
+  color:var(--blue);
+  font-weight:400;
+}
+.hero-text p.lead{
+  font-size:17px;line-height:1.75;
+  max-width:480px;margin-bottom:48px;
+  color:var(--ink-soft);
+  animation:fadeUp 1s .4s both;
+}
+.hero-ctas{display:flex;gap:18px;flex-wrap:wrap;animation:fadeUp 1s .55s both}
+.btn{
+  display:inline-flex;align-items:center;gap:12px;
+  padding:16px 32px;
+  font-size:13px;font-weight:500;letter-spacing:.14em;
+  text-transform:uppercase;
+  border-radius:2px;cursor:pointer;
+  transition:all .35s ease;
+  border:1px solid;
+}
+.btn-primary{background:var(--blue);border-color:var(--blue);color:var(--ivory)}
+.btn-primary:hover{background:var(--blue-deep);border-color:var(--blue-deep);transform:translateY(-2px);box-shadow:0 12px 28px -12px rgba(46,74,107,.5)}
+.btn-ghost{background:transparent;border-color:var(--ink);color:var(--ink)}
+.btn-ghost:hover{background:var(--ink);color:var(--ivory)}
+.btn .arrow{transition:transform .3s}
+.btn:hover .arrow{transform:translateX(4px)}
+
+.hero-visual{position:relative;animation:fadeUp 1.2s .6s both}
+.hero-img-frame{
+  position:relative;
+  aspect-ratio:4/5;
+  border-radius:2px;
+  overflow:hidden;
+  background:linear-gradient(135deg,#cdd6df 0%, #e8dfd0 100%);
+  box-shadow:0 30px 80px -30px rgba(28,49,73,.35);
+}
+.hero-img-frame::after{
+  content:"";position:absolute;inset:0;
+  background:linear-gradient(180deg,transparent 60%,rgba(28,49,73,.18));
+}
+/* SVG illustration as hero image */
+.hero-img-frame svg{width:100%;height:100%;display:block}
+
+.hero-badge{
+  position:absolute;
+  bottom:40px;left:-40px;
+  background:var(--ivory);
+  padding:22px 26px;
+  border-radius:2px;
+  box-shadow:0 18px 50px -20px rgba(28,49,73,.3);
+  display:flex;align-items:center;gap:18px;
+  border-left:2px solid var(--gold);
+}
+.hero-badge-num{
+  font-family:'Cormorant Garamond',serif;
+  font-size:38px;color:var(--blue);line-height:1;
+}
+.hero-badge-text{
+  font-size:11px;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--ink-soft);line-height:1.5;
+}
+.hero-badge-stars{color:var(--gold);font-size:13px;letter-spacing:.15em;margin-bottom:4px}
+
+.hero-meta{
+  position:absolute;
+  top:60px;right:-30px;
+  writing-mode:vertical-rl;
+  font-size:10.5px;letter-spacing:.4em;
+  text-transform:uppercase;
+  color:var(--grey);
+}
+
+/* ============ MARQUEE ============ */
+.marquee{
+  border-top:1px solid var(--rule);
+  border-bottom:1px solid var(--rule);
+  padding:26px 0;
+  background:var(--ivory);
+  overflow:hidden;
+  white-space:nowrap;
+}
+.marquee-track{display:inline-flex;gap:64px;animation:scroll 38s linear infinite}
+.marquee-item{
+  font-family:'Cormorant Garamond',serif;
+  font-size:18px;font-style:italic;color:var(--ink-soft);
+  display:inline-flex;align-items:center;gap:64px;
+}
+.marquee-item::after{
+  content:"✦";color:var(--gold);font-size:11px;font-style:normal;
+}
+
+/* ============ ABOUT ============ */
+.about{padding:140px 0;background:var(--ivory);position:relative}
+.about-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:100px;align-items:center}
+.about-images{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.about-img{
+  border-radius:2px;overflow:hidden;
+  background:var(--bone);
+  aspect-ratio:3/4;
+  box-shadow:0 14px 40px -22px rgba(28,49,73,.3);
+}
+.about-img:first-child{margin-top:60px}
+.about-img svg{width:100%;height:100%;display:block}
+
+.about-text .eyebrow{margin-bottom:28px}
+.about-text h2{
+  font-size:clamp(38px,4vw,56px);
+  margin-bottom:32px;
+}
+.about-text h2 em{font-style:italic;color:var(--blue)}
+.about-text p{margin-bottom:20px;max-width:540px}
+.signature{
+  margin-top:36px;
+  font-family:'Cormorant Garamond',serif;
+  font-style:italic;font-size:24px;color:var(--blue);
+  letter-spacing:.01em;
+}
+.signature small{
+  display:block;
+  font-family:'Inter',sans-serif;
+  font-size:11px;font-style:normal;letter-spacing:.22em;
+  text-transform:uppercase;color:var(--gold);margin-top:6px;
+  font-weight:500;
+}
+
+.pillars{
+  display:grid;grid-template-columns:repeat(4,1fr);
+  gap:0;margin-top:80px;
+  border-top:1px solid var(--rule);
+  border-bottom:1px solid var(--rule);
+}
+.pillar{
+  padding:36px 28px;
+  border-right:1px solid var(--rule);
+  text-align:center;
+}
+.pillar:last-child{border-right:none}
+.pillar-num{
+  font-family:'Cormorant Garamond',serif;
+  font-style:italic;font-size:14px;color:var(--gold);
+  letter-spacing:.2em;margin-bottom:12px;
+}
+.pillar h4{
+  font-size:22px;margin-bottom:10px;
+}
+.pillar p{font-size:13.5px;line-height:1.6;color:var(--ink-soft)}
+
+/* ============ SERVICES ============ */
+.services{
+  padding:140px 0;
+  background:linear-gradient(180deg,var(--ivory) 0%, var(--bone) 100%);
+}
+.services-head{
+  display:grid;grid-template-columns:1fr 1fr;gap:80px;
+  align-items:end;margin-bottom:80px;
+}
+.services-head h2{
+  font-size:clamp(40px,4.5vw,64px);
+}
+.services-head h2 em{font-style:italic;color:var(--blue)}
+.services-head p{font-size:16px;max-width:440px;color:var(--ink-soft)}
+
+.service-grid{
+  display:grid;grid-template-columns:repeat(3,1fr);
+  gap:1px;background:var(--rule);
+  border:1px solid var(--rule);
+}
+.service-card{
+  background:var(--ivory);
+  padding:48px 38px;
+  position:relative;
+  transition:background .5s ease;
+  cursor:default;
+  display:flex;flex-direction:column;
+  min-height:340px;
+}
+.service-card:hover{background:#fff}
+.service-num{
+  position:absolute;top:32px;right:38px;
+  font-family:'Cormorant Garamond',serif;
+  font-style:italic;font-size:14px;color:var(--gold-soft);
+  letter-spacing:.15em;
+}
+.service-icon{
+  width:44px;height:44px;
+  margin-bottom:32px;
+  color:var(--blue);
+  transition:transform .5s ease;
+}
+.service-card:hover .service-icon{transform:translateY(-4px)}
+.service-card h3{
+  font-size:26px;margin-bottom:14px;
+  font-weight:500;
+}
+.service-card p{font-size:14px;line-height:1.7;color:var(--ink-soft);flex-grow:1}
+.service-link{
+  margin-top:24px;
+  font-size:11px;letter-spacing:.22em;text-transform:uppercase;
+  color:var(--ink);font-weight:500;
+  display:inline-flex;align-items:center;gap:10px;
+}
+.service-link::after{
+  content:"→";
+  transition:transform .3s;
+}
+.service-card:hover .service-link::after{transform:translateX(5px)}
+
+/* ============ APPROACH (Professional Care) ============ */
+.approach{
+  padding:140px 0;
+  background:var(--blue-deep);
+  color:var(--bone);
+  position:relative;overflow:hidden;
+}
+.approach::before{
+  content:"";position:absolute;
+  top:-100px;right:-100px;width:400px;height:400px;
+  border:1px solid rgba(194,166,114,.15);
+  border-radius:50%;
+}
+.approach::after{
+  content:"";position:absolute;
+  bottom:-150px;left:-150px;width:500px;height:500px;
+  border:1px solid rgba(194,166,114,.1);
+  border-radius:50%;
+}
+.approach .eyebrow{color:var(--gold-soft)}
+.approach .eyebrow::before{background:var(--gold-soft)}
+.approach-grid{
+  display:grid;grid-template-columns:.85fr 1.15fr;
+  gap:80px;align-items:center;position:relative;z-index:2;
+}
+.approach h2{
+  color:var(--ivory);
+  font-size:clamp(40px,4.5vw,60px);
+  margin:24px 0 32px;
+}
+.approach h2 em{color:var(--gold-soft);font-style:italic}
+.approach p.lead{
+  color:rgba(243,237,227,.8);
+  font-size:16px;line-height:1.85;margin-bottom:36px;
+}
+
+.approach-features{
+  display:grid;grid-template-columns:1fr 1fr;
+  gap:32px 40px;
+}
+.feature{
+  padding:24px 0;
+  border-top:1px solid rgba(194,166,114,.2);
+}
+.feature-num{
+  font-family:'Cormorant Garamond',serif;
+  font-style:italic;font-size:13px;
+  color:var(--gold-soft);letter-spacing:.15em;
+  margin-bottom:12px;
+}
+.feature h4{
+  color:var(--ivory);font-size:21px;
+  margin-bottom:10px;font-weight:500;
+}
+.feature p{
+  color:rgba(243,237,227,.7);
+  font-size:13.5px;line-height:1.65;
+}
+
+/* ============ REVIEWS ============ */
+.reviews{padding:140px 0;background:var(--ivory)}
+.reviews-head{text-align:center;margin-bottom:80px}
+.reviews-head h2{
+  font-size:clamp(40px,4.5vw,60px);
+  margin:24px 0 24px;
+}
+.reviews-head h2 em{font-style:italic;color:var(--blue)}
+.reviews-head .eyebrow{justify-content:center;display:inline-flex}
+
+.rating-display{
+  display:flex;align-items:center;justify-content:center;
+  gap:36px;margin-bottom:30px;
+  flex-wrap:wrap;
+}
+.rating-big{
+  font-family:'Cormorant Garamond',serif;
+  font-size:84px;color:var(--blue);
+  line-height:1;letter-spacing:-.02em;
+}
+.rating-detail{text-align:left}
+.rating-stars{color:var(--gold);font-size:20px;letter-spacing:.22em;margin-bottom:4px}
+.rating-meta{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--ink-soft)}
+
+.rating-bars{
+  max-width:420px;margin:0 auto;
+  display:grid;gap:8px;
+}
+.rating-row{
+  display:grid;grid-template-columns:30px 1fr 30px;
+  align-items:center;gap:14px;font-size:12px;color:var(--ink-soft);
+}
+.rating-bar{
+  height:4px;background:var(--bone);
+  border-radius:2px;overflow:hidden;
+}
+.rating-bar-fill{height:100%;background:var(--gold);transition:width 1.2s ease}
+
+.testimonials{
+  display:grid;grid-template-columns:repeat(3,1fr);
+  gap:28px;margin-top:80px;
+}
+.testimonial{
+  background:var(--bone);
+  padding:42px 36px;
+  border-radius:2px;
+  position:relative;
+  transition:transform .4s ease, box-shadow .4s ease;
+}
+.testimonial:hover{transform:translateY(-4px);box-shadow:0 22px 50px -25px rgba(28,49,73,.25)}
+.testimonial::before{
+  content:"\201C";
+  position:absolute;
+  top:14px;left:30px;
+  font-family:'Cormorant Garamond',serif;
+  font-size:80px;color:var(--gold-soft);
+  line-height:1;opacity:.6;
+}
+.testimonial-stars{color:var(--gold);font-size:13px;letter-spacing:.18em;margin-bottom:18px;position:relative;z-index:2}
+.testimonial-text{
+  font-family:'Cormorant Garamond',serif;
+  font-size:21px;line-height:1.45;
+  color:var(--ink);font-style:italic;
+  margin-bottom:26px;font-weight:400;
+  position:relative;z-index:2;
+}
+.testimonial-author{
+  display:flex;align-items:center;gap:14px;
+  padding-top:22px;border-top:1px solid var(--rule);
+}
+.testimonial-avatar{
+  width:42px;height:42px;border-radius:50%;
+  background:var(--blue);color:var(--ivory);
+  display:flex;align-items:center;justify-content:center;
+  font-family:'Cormorant Garamond',serif;font-size:18px;
+}
+.testimonial-name{font-size:13px;font-weight:500;color:var(--ink)}
+.testimonial-role{font-size:11px;letter-spacing:.15em;text-transform:uppercase;color:var(--gold)}
+
+/* ============ GALLERY ============ */
+.gallery{padding:140px 0;background:var(--bone)}
+.gallery-head{
+  display:flex;justify-content:space-between;align-items:end;
+  gap:60px;margin-bottom:60px;flex-wrap:wrap;
+}
+.gallery-head h2{
+  font-size:clamp(40px,4.5vw,60px);
+}
+.gallery-head h2 em{font-style:italic;color:var(--blue)}
+.gallery-head p{max-width:380px;font-size:15px}
+
+.gallery-grid{
+  display:grid;
+  grid-template-columns:repeat(6,1fr);
+  grid-template-rows:240px 240px;
+  gap:14px;
+}
+.gallery-item{
+  overflow:hidden;border-radius:2px;
+  background:var(--beige);
+  position:relative;
+  transition:all .5s ease;
+  cursor:pointer;
+}
+.gallery-item:nth-child(1){grid-column:span 3;grid-row:span 2}
+.gallery-item:nth-child(2){grid-column:span 3;grid-row:span 1}
+.gallery-item:nth-child(3){grid-column:span 1;grid-row:span 1}
+.gallery-item:nth-child(4){grid-column:span 2;grid-row:span 1}
+.gallery-item svg{width:100%;height:100%;display:block;transition:transform 1.2s ease}
+.gallery-item:hover svg{transform:scale(1.06)}
+.gallery-item::after{
+  content:"";position:absolute;inset:0;
+  background:linear-gradient(180deg,transparent 50%,rgba(28,49,73,.4));
+  opacity:0;transition:opacity .4s;
+}
+.gallery-item:hover::after{opacity:1}
+.gallery-caption{
+  position:absolute;bottom:24px;left:24px;right:24px;
+  color:var(--ivory);
+  font-family:'Cormorant Garamond',serif;
+  font-size:18px;font-style:italic;
+  opacity:0;transform:translateY(10px);
+  transition:all .4s ease;
+  z-index:2;
+}
+.gallery-item:hover .gallery-caption{opacity:1;transform:translateY(0)}
+
+/* ============ CONTACT ============ */
+.contact{padding:140px 0;background:var(--ivory)}
+.contact-grid{
+  display:grid;grid-template-columns:1.1fr .9fr;
+  gap:80px;align-items:start;
+}
+.contact-info .eyebrow{margin-bottom:28px}
+.contact-info h2{
+  font-size:clamp(40px,4.5vw,58px);
+  margin-bottom:36px;
+}
+.contact-info h2 em{font-style:italic;color:var(--blue)}
+.contact-info > p{margin-bottom:48px;max-width:480px}
+
+.contact-details{display:grid;gap:28px;margin-bottom:48px}
+.contact-item{
+  display:flex;gap:22px;
+  padding-bottom:24px;
+  border-bottom:1px solid var(--rule);
+}
+.contact-icon{
+  width:42px;height:42px;flex-shrink:0;
+  background:var(--blue-pale);
+  border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+  color:var(--blue);
+}
+.contact-label{
+  font-size:10.5px;letter-spacing:.24em;text-transform:uppercase;
+  color:var(--gold);font-weight:500;margin-bottom:6px;
+}
+.contact-value{font-size:16px;color:var(--ink);line-height:1.5}
+.contact-value small{display:block;font-size:13px;color:var(--ink-soft);margin-top:3px}
+
+.map-wrap{
+  position:relative;
+  border-radius:2px;overflow:hidden;
+  aspect-ratio:4/5;
+  background:var(--bone);
+  box-shadow:0 30px 70px -30px rgba(28,49,73,.3);
+}
+.map-wrap iframe{width:100%;height:100%;border:0}
+.map-overlay{
+  position:absolute;
+  bottom:24px;left:24px;right:24px;
+  background:var(--ivory);
+  padding:22px 24px;
+  border-left:2px solid var(--gold);
+  box-shadow:0 14px 40px -18px rgba(28,49,73,.25);
+}
+.map-overlay-title{
+  font-family:'Cormorant Garamond',serif;
+  font-size:20px;color:var(--ink);margin-bottom:4px;
+}
+.map-overlay-addr{font-size:12.5px;color:var(--ink-soft)}
+
+/* ============ APPOINTMENT CTA ============ */
+.cta-section{
+  padding:120px 0;
+  background:var(--blue-deep);
+  position:relative;overflow:hidden;
+  color:var(--ivory);
+}
+.cta-section::before{
+  content:"";position:absolute;
+  top:50%;left:50%;transform:translate(-50%,-50%);
+  width:140%;height:140%;
+  background:radial-gradient(ellipse at center, rgba(194,166,114,.08) 0%, transparent 60%);
+}
+.cta-inner{
+  position:relative;z-index:2;
+  text-align:center;max-width:780px;margin:0 auto;
+}
+.cta-inner .eyebrow{color:var(--gold-soft);justify-content:center;display:inline-flex}
+.cta-inner .eyebrow::before{background:var(--gold-soft)}
+.cta-inner h2{
+  color:var(--ivory);
+  font-size:clamp(46px,5.5vw,76px);
+  margin:28px 0 28px;
+  font-weight:300;
+}
+.cta-inner h2 em{color:var(--gold-soft);font-style:italic}
+.cta-inner p{
+  color:rgba(243,237,227,.78);
+  font-size:17px;max-width:560px;margin:0 auto 48px;
+}
+.cta-buttons{display:flex;gap:18px;justify-content:center;flex-wrap:wrap}
+.btn-gold{
+  background:var(--gold);border-color:var(--gold);color:var(--ivory);
+}
+.btn-gold:hover{background:var(--gold-soft);border-color:var(--gold-soft);transform:translateY(-2px)}
+.btn-outline{background:transparent;border-color:rgba(243,237,227,.4);color:var(--ivory)}
+.btn-outline:hover{background:var(--ivory);color:var(--ink);border-color:var(--ivory)}
+
+/* ============ FOOTER ============ */
+footer{
+  background:var(--ink);
+  color:rgba(243,237,227,.7);
+  padding:80px 0 32px;
+}
+.footer-grid{
+  display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;
+  gap:60px;
+  padding-bottom:60px;
+  border-bottom:1px solid rgba(243,237,227,.1);
+}
+.footer-brand .logo-text{color:var(--ivory)}
+.footer-brand .logo-mark{background:var(--gold);color:var(--ink)}
+.footer-brand p{
+  margin-top:24px;font-size:13.5px;line-height:1.7;
+  max-width:300px;
+}
+footer h5{
+  font-family:'Inter',sans-serif;
+  font-size:11px;letter-spacing:.24em;
+  text-transform:uppercase;color:var(--gold-soft);
+  margin-bottom:24px;font-weight:500;
+}
+footer ul{list-style:none}
+footer li{margin-bottom:12px}
+footer li a{
+  font-size:13.5px;
+  color:rgba(243,237,227,.7);
+  transition:color .3s;
+}
+footer li a:hover{color:var(--gold-soft)}
+.footer-bottom{
+  padding-top:32px;
+  display:flex;justify-content:space-between;
+  flex-wrap:wrap;gap:16px;
+  font-size:12px;color:rgba(243,237,227,.5);
+}
+.footer-bottom em{font-family:'Cormorant Garamond',serif;color:var(--gold-soft)}
+
+/* ============ ANIMATIONS ============ */
+@keyframes fadeUp{
+  from{opacity:0;transform:translateY(24px)}
+  to{opacity:1;transform:translateY(0)}
+}
+@keyframes scroll{
+  from{transform:translateX(0)}
+  to{transform:translateX(-50%)}
+}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .9s ease, transform .9s ease}
+.reveal.in{opacity:1;transform:translateY(0)}
+
+/* ============ RESPONSIVE ============ */
+@media (max-width:980px){
+  .nav-links,.nav-cta{display:none}
+  .menu-toggle{display:block}
+  .hero-grid,.about-grid,.services-head,.approach-grid,.contact-grid{
+    grid-template-columns:1fr;gap:60px;
+  }
+  .hero{padding:120px 0 60px;min-height:auto}
+  .hero::before{width:100%;height:50%;top:auto;bottom:0}
+  .hero-meta{display:none}
+  .hero-badge{left:20px;bottom:20px}
+  .pillars{grid-template-columns:repeat(2,1fr)}
+  .pillar{border-bottom:1px solid var(--rule)}
+  .pillar:nth-child(2){border-right:none}
+  .service-grid{grid-template-columns:1fr}
+  .approach-features{grid-template-columns:1fr}
+  .testimonials{grid-template-columns:1fr;gap:18px}
+  .gallery-grid{grid-template-columns:repeat(2,1fr);grid-template-rows:200px 200px 200px 200px}
+  .gallery-item:nth-child(1),.gallery-item:nth-child(2),.gallery-item:nth-child(3),.gallery-item:nth-child(4){
+    grid-column:span 1;grid-row:span 1;
+  }
+  .footer-grid{grid-template-columns:1fr 1fr;gap:40px}
+  .about-img:first-child{margin-top:0}
+  .wrap{padding:0 22px}
+  section{padding:90px 0 !important}
+}
+@media (max-width:560px){
+  .footer-grid{grid-template-columns:1fr}
+  .pillars{grid-template-columns:1fr}
+  .pillar{border-right:none}
+  .rating-display{flex-direction:column;gap:18px}
+  .rating-detail{text-align:center}
+  .hero-ctas,.cta-buttons{flex-direction:column;align-items:stretch}
+  .btn{justify-content:center}
+}
+</style>
+</head>
+<body>
+
+<!-- ============ NAV ============ -->
+<nav class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a href="#" class="logo">
+      <div class="logo-mark">D</div>
+      <div class="logo-text">
+        Cabinet Saint Georges
+        <small>Dermatologie · Paris</small>
+      </div>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#about">The Practice</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#approach">Our Approach</a></li>
+      <li><a href="#reviews">Patients</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="nav-cta">Book Appointment</button>
+    <button class="menu-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-text">
+      <span class="eyebrow">Established Paris · 9ᵉ Arrondissement</span>
+      <h1>Expert Dermatology Care in the <em>Heart of Paris</em></h1>
+      <p class="lead">Personalized dermatological treatments combining modern medical expertise with patient-focused care, in a calm and welcoming setting on Rue Saint-Georges.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-primary" href="#contact">Book an Appointment <span class="arrow">→</span></a>
+        <a class="btn btn-ghost" href="#services">Discover Our Services</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-img-frame">
+        <!-- Editorial illustration: serene clinic atmosphere -->
+        <svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+          <defs>
+            <linearGradient id="bgg" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#e8dfd0"/>
+              <stop offset="1" stop-color="#c9d2dc"/>
+            </linearGradient>
+            <linearGradient id="skin" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#f5e6d4"/>
+              <stop offset="1" stop-color="#e8c9a6"/>
+            </linearGradient>
+            <linearGradient id="coat" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#fdfcf9"/>
+              <stop offset="1" stop-color="#ebe5d6"/>
+            </linearGradient>
+            <radialGradient id="glow" cx="0.5" cy="0.3" r="0.6">
+              <stop offset="0" stop-color="#fbf8f3" stop-opacity="0.5"/>
+              <stop offset="1" stop-color="#fbf8f3" stop-opacity="0"/>
+            </radialGradient>
+          </defs>
+
+          <rect width="400" height="500" fill="url(#bgg)"/>
+          <rect width="400" height="500" fill="url(#glow)"/>
+
+          <!-- Window light -->
+          <rect x="20" y="40" width="120" height="180" fill="#fbf8f3" opacity="0.55" rx="2"/>
+          <line x1="80" y1="40" x2="80" y2="220" stroke="#d8cab0" stroke-width="0.6"/>
+          <line x1="20" y1="130" x2="140" y2="130" stroke="#d8cab0" stroke-width="0.6"/>
+
+          <!-- Soft botanical -->
+          <g opacity="0.35">
+            <path d="M 350 60 Q 340 100 360 140 Q 380 160 370 200" stroke="#2e4a6b" stroke-width="0.8" fill="none"/>
+            <ellipse cx="355" cy="80" rx="8" ry="3" fill="#2e4a6b" transform="rotate(-30 355 80)"/>
+            <ellipse cx="365" cy="110" rx="9" ry="3.5" fill="#2e4a6b" transform="rotate(20 365 110)"/>
+            <ellipse cx="370" cy="155" rx="7" ry="3" fill="#2e4a6b" transform="rotate(-15 370 155)"/>
+            <ellipse cx="372" cy="185" rx="8" ry="3" fill="#2e4a6b" transform="rotate(35 372 185)"/>
+          </g>
+
+          <!-- Dermatologist figure: shoulder + head profile -->
+          <!-- Lab coat -->
+          <path d="M 140 340 Q 145 300 175 285 L 230 280 Q 280 295 290 340 L 295 500 L 130 500 Z" fill="url(#coat)"/>
+          <!-- Coat seam -->
+          <line x1="215" y1="290" x2="215" y2="500" stroke="#e8dfd0" stroke-width="1"/>
+          <!-- Collar -->
+          <path d="M 195 285 L 215 305 L 235 285" fill="none" stroke="#d8cab0" stroke-width="1.2"/>
+          <!-- Stethoscope hint -->
+          <path d="M 200 305 Q 205 340 220 350" stroke="#1c3149" stroke-width="2" fill="none" opacity="0.6"/>
+          <circle cx="222" cy="352" r="5" fill="#1c3149" opacity="0.6"/>
+
+          <!-- Neck -->
+          <path d="M 200 270 Q 200 285 195 295 L 235 295 Q 230 285 230 270 Z" fill="url(#skin)"/>
+
+          <!-- Head profile -->
+          <path d="M 175 230 Q 170 195 195 180 Q 230 170 245 200 Q 250 235 240 260 Q 225 275 205 273 Q 185 270 178 255 Q 173 245 175 230 Z" fill="url(#skin)"/>
+
+          <!-- Hair bun -->
+          <ellipse cx="180" cy="195" rx="14" ry="18" fill="#3b2e22"/>
+          <ellipse cx="195" cy="178" rx="22" ry="14" fill="#3b2e22"/>
+          <ellipse cx="225" cy="180" rx="16" ry="11" fill="#3b2e22"/>
+          <circle cx="170" cy="210" r="8" fill="#3b2e22"/>
+
+          <!-- Subtle face features -->
+          <path d="M 220 220 Q 226 222 228 226" stroke="#a98a4f" stroke-width="0.8" fill="none" opacity="0.5"/>
+          <ellipse cx="232" cy="232" rx="2" ry="1" fill="#1a2230" opacity="0.5"/>
+          <path d="M 225 248 Q 230 252 232 250" stroke="#a98a4f" stroke-width="0.8" fill="none" opacity="0.4"/>
+
+          <!-- Earring -->
+          <circle cx="178" cy="252" r="1.5" fill="#a98a4f"/>
+
+          <!-- Decorative circle (medical motif) -->
+          <circle cx="320" cy="380" r="50" fill="none" stroke="#a98a4f" stroke-width="0.8" opacity="0.4"/>
+          <circle cx="320" cy="380" r="35" fill="none" stroke="#a98a4f" stroke-width="0.5" opacity="0.3"/>
+          <text x="320" y="385" text-anchor="middle" font-family="Cormorant Garamond, serif" font-style="italic" font-size="12" fill="#1c3149" opacity="0.7">est.</text>
+
+          <!-- Light grain -->
+          <rect width="400" height="500" fill="#1a2230" opacity="0.02"/>
+        </svg>
+      </div>
+      <div class="hero-badge">
+        <div class="hero-badge-num">4.9</div>
+        <div>
+          <div class="hero-badge-stars">★ ★ ★ ★ ★</div>
+          <div class="hero-badge-text">14 Patient<br/>Reviews</div>
+        </div>
+      </div>
+      <div class="hero-meta">— Cabinet Saint Georges · 75009</div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MARQUEE ============ -->
+<div class="marquee">
+  <div class="marquee-track">
+    <span class="marquee-item">General Dermatology</span>
+    <span class="marquee-item">Skin Consultations</span>
+    <span class="marquee-item">Mole &amp; Skin Checks</span>
+    <span class="marquee-item">Acne Treatment</span>
+    <span class="marquee-item">Cosmetic Dermatology</span>
+    <span class="marquee-item">Skin Health</span>
+    <span class="marquee-item">General Dermatology</span>
+    <span class="marquee-item">Skin Consultations</span>
+    <span class="marquee-item">Mole &amp; Skin Checks</span>
+    <span class="marquee-item">Acne Treatment</span>
+    <span class="marquee-item">Cosmetic Dermatology</span>
+    <span class="marquee-item">Skin Health</span>
+  </div>
+</div>
+
+<!-- ============ ABOUT ============ -->
+<section class="about" id="about">
+  <div class="wrap about-grid">
+    <div class="about-images reveal">
+      <div class="about-img">
+        <!-- Clinic interior 1 -->
+        <svg viewBox="0 0 300 400" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+          <defs>
+            <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#f3ede3"/>
+              <stop offset="1" stop-color="#e8dfd0"/>
+            </linearGradient>
+          </defs>
+          <rect width="300" height="400" fill="url(#wall)"/>
+          <!-- Floor -->
+          <rect y="280" width="300" height="120" fill="#d8cab0" opacity="0.5"/>
+          <line x1="0" y1="280" x2="300" y2="280" stroke="#a98a4f" stroke-width="0.5" opacity="0.4"/>
+          <!-- Window -->
+          <rect x="40" y="50" width="100" height="170" fill="#fbf8f3" opacity="0.7" rx="1"/>
+          <line x1="90" y1="50" x2="90" y2="220" stroke="#c2a672" stroke-width="0.5"/>
+          <line x1="40" y1="135" x2="140" y2="135" stroke="#c2a672" stroke-width="0.5"/>
+          <!-- Chair -->
+          <rect x="180" y="200" width="80" height="90" rx="6" fill="#2e4a6b" opacity="0.85"/>
+          <rect x="180" y="180" width="80" height="40" rx="6" fill="#2e4a6b"/>
+          <rect x="195" y="290" width="6" height="40" fill="#1a2230"/>
+          <rect x="240" y="290" width="6" height="40" fill="#1a2230"/>
+          <!-- Plant -->
+          <rect x="35" y="320" width="40" height="50" rx="2" fill="#1c3149"/>
+          <path d="M 55 320 Q 45 290 50 260 Q 55 230 60 250 Q 65 280 60 320" fill="#2e4a6b" opacity="0.8"/>
+          <path d="M 55 320 Q 65 295 70 270" stroke="#2e4a6b" stroke-width="2" fill="none"/>
+          <ellipse cx="48" cy="265" rx="6" ry="3" fill="#2e4a6b" transform="rotate(-30 48 265)"/>
+          <ellipse cx="68" cy="275" rx="6" ry="3" fill="#2e4a6b" transform="rotate(30 68 275)"/>
+          <!-- Frame on wall -->
+          <rect x="170" y="60" width="80" height="100" fill="none" stroke="#a98a4f" stroke-width="1" opacity="0.6"/>
+          <rect x="178" y="68" width="64" height="84" fill="#fbf8f3" opacity="0.6"/>
+        </svg>
+      </div>
+      <div class="about-img">
+        <!-- Clinic interior 2 -->
+        <svg viewBox="0 0 300 400" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+          <defs>
+            <linearGradient id="wall2" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#e6ecf2"/>
+              <stop offset="1" stop-color="#c9d2dc"/>
+            </linearGradient>
+          </defs>
+          <rect width="300" height="400" fill="url(#wall2)"/>
+          <!-- Counter / desk -->
+          <rect y="240" width="300" height="160" fill="#fbf8f3"/>
+          <rect y="240" width="300" height="6" fill="#a98a4f" opacity="0.4"/>
+          <!-- Bottles (skincare) -->
+          <rect x="50" y="180" width="22" height="60" rx="3" fill="#1c3149"/>
+          <rect x="48" y="170" width="26" height="14" rx="2" fill="#a98a4f"/>
+          <rect x="90" y="160" width="28" height="80" rx="3" fill="#fbf8f3" stroke="#d8cab0" stroke-width="1"/>
+          <rect x="88" y="148" width="32" height="14" rx="2" fill="#2e4a6b"/>
+          <rect x="135" y="190" width="24" height="50" rx="3" fill="#e8dfd0" stroke="#a98a4f" stroke-width="0.6"/>
+          <rect x="133" y="180" width="28" height="12" rx="2" fill="#a98a4f"/>
+          <rect x="180" y="170" width="20" height="70" rx="2" fill="#fbf8f3" stroke="#2e4a6b" stroke-width="0.8"/>
+          <rect x="220" y="200" width="30" height="40" rx="3" fill="#1c3149" opacity="0.85"/>
+          <!-- Light fixture -->
+          <line x1="150" y1="0" x2="150" y2="40" stroke="#a98a4f" stroke-width="1" opacity="0.5"/>
+          <ellipse cx="150" cy="50" rx="40" ry="10" fill="none" stroke="#a98a4f" stroke-width="1" opacity="0.5"/>
+          <ellipse cx="150" cy="50" rx="40" ry="10" fill="#fbf8f3" opacity="0.4"/>
+          <!-- Soap bowl -->
+          <ellipse cx="240" cy="245" rx="40" ry="6" fill="#d8cab0" opacity="0.5"/>
+        </svg>
+      </div>
+    </div>
+    <div class="about-text reveal">
+      <span class="eyebrow">The Practice</span>
+      <h2>A calm Parisian setting for thoughtful, <em>medical-grade</em> skin care.</h2>
+      <p>Cabinet Dermatologie Saint Georges provides professional dermatology care in a calm and welcoming environment, combining medical expertise with personalized patient attention.</p>
+      <p>From our consulting rooms on Rue Saint-Georges in the 9ᵉ arrondissement, we treat the full spectrum of dermatological conditions with discretion, precision, and time given generously to every patient who walks through our doors.</p>
+      <div class="signature">
+        Cabinet Dermatologie Saint Georges
+        <small>— Paris, 9ᵉ</small>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <div class="pillars reveal">
+      <div class="pillar">
+        <div class="pillar-num">— 01 —</div>
+        <h4>Expertise</h4>
+        <p>Years of medical experience guiding every consultation and diagnosis.</p>
+      </div>
+      <div class="pillar">
+        <div class="pillar-num">— 02 —</div>
+        <h4>Comfort</h4>
+        <p>A serene, private environment designed for ease and reassurance.</p>
+      </div>
+      <div class="pillar">
+        <div class="pillar-num">— 03 —</div>
+        <h4>Modernity</h4>
+        <p>Contemporary equipment and protocols, applied with measured judgement.</p>
+      </div>
+      <div class="pillar">
+        <div class="pillar-num">— 04 —</div>
+        <h4>Trust</h4>
+        <p>Honest counsel, considered recommendations, no unnecessary procedures.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SERVICES ============ -->
+<section class="services" id="services">
+  <div class="wrap">
+    <div class="services-head reveal">
+      <div>
+        <span class="eyebrow">Our Services</span>
+        <h2 style="margin-top:24px">A complete range of <em>dermatological care</em>, delivered with quiet precision.</h2>
+      </div>
+      <p>From routine skin examinations to advanced cosmetic procedures, each service is built on a foundation of careful medical assessment and personal attention.</p>
+    </div>
+
+    <div class="service-grid reveal">
+      <div class="service-card">
+        <span class="service-num">— 01</span>
+        <svg class="service-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.2">
+          <circle cx="24" cy="24" r="18"/>
+          <path d="M16 24h16M24 16v16"/>
+          <circle cx="24" cy="24" r="3" fill="currentColor" opacity=".15"/>
+        </svg>
+        <h3>General Dermatology</h3>
+        <p>Comprehensive evaluation and treatment of skin, hair, and nail conditions for adults and children.</p>
+        <span class="service-link">Learn more</span>
+      </div>
+
+      <div class="service-card">
+        <span class="service-num">— 02</span>
+        <svg class="service-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.2">
+          <path d="M14 20c0-5.5 4.5-10 10-10s10 4.5 10 10v6c0 5.5-4.5 10-10 10s-10-4.5-10-10z"/>
+          <path d="M19 22v4M29 22v4M21 30c1.5 1.5 4.5 1.5 6 0"/>
+        </svg>
+        <h3>Skin Consultations</h3>
+        <p>Personalized one-to-one consultations with thorough medical history and tailored care plans.</p>
+        <span class="service-link">Learn more</span>
+      </div>
+
+      <div class="service-card">
+        <span class="service-num">— 03</span>
+        <svg class="service-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.2">
+          <circle cx="18" cy="20" r="3"/>
+          <circle cx="32" cy="22" r="2"/>
+          <circle cx="22" cy="32" r="2.5"/>
+          <circle cx="30" cy="14" r="1.5"/>
+          <rect x="6" y="6" width="36" height="36" rx="3"/>
+        </svg>
+        <h3>Acne Treatment</h3>
+        <p>Modern, evidence-based protocols for acne and post-inflammatory concerns at every stage of life.</p>
+        <span class="service-link">Learn more</span>
+      </div>
+
+      <div class="service-card">
+        <span class="service-num">— 04</span>
+        <svg class="service-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.2">
+          <circle cx="22" cy="22" r="10"/>
+          <path d="M30 30l8 8"/>
+          <circle cx="22" cy="22" r="4" fill="currentColor" opacity=".15"/>
+        </svg>
+        <h3>Mole &amp; Skin Checks</h3>
+        <p>Full-body skin examinations with dermoscopy for early detection and ongoing surveillance.</p>
+        <span class="service-link">Learn more</span>
+      </div>
+
+      <div class="service-card">
+        <span class="service-num">— 05</span>
+        <svg class="service-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.2">
+          <path d="M24 8c-3 6-9 8-9 16 0 6 4 10 9 10s9-4 9-10c0-8-6-10-9-16z"/>
+          <path d="M20 26c1 2 3 3 4 3" stroke-linecap="round"/>
+        </svg>
+        <h3>Cosmetic Dermatology</h3>
+        <p>Subtle, considered treatments to refresh and rebalance the skin without altering its character.</p>
+        <span class="service-link">Learn more</span>
+      </div>
+
+      <div class="service-card">
+        <span class="service-num">— 06</span>
+        <svg class="service-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.2">
+          <path d="M10 24c4-6 10-10 14-10s10 4 14 10c-4 6-10 10-14 10s-10-4-14-10z"/>
+          <circle cx="24" cy="24" r="4" fill="currentColor" opacity=".15"/>
+          <circle cx="24" cy="24" r="4"/>
+        </svg>
+        <h3>Skin Health Treatments</h3>
+        <p>Long-term care for sensitive, reactive, or compromised skin — restoring barrier and balance.</p>
+        <span class="service-link">Learn more</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ APPROACH ============ -->
+<section class="approach" id="approach">
+  <div class="wrap approach-grid">
+    <div class="reveal">
+      <span class="eyebrow">Our Approach</span>
+      <h2>Professional care, <em>delivered personally</em>.</h2>
+      <p class="lead">Every consultation begins with listening. We take the time to understand your skin's history, your concerns, and your goals — then build a plan that respects all three. Our work blends rigorous medicine with the patient-first warmth of a private practice.</p>
+      <a class="btn btn-gold" href="#contact">Schedule a Consultation <span class="arrow">→</span></a>
+    </div>
+
+    <div class="approach-features reveal">
+      <div class="feature">
+        <div class="feature-num">— 01</div>
+        <h4>Personalized Consultations</h4>
+        <p>Time given generously. No rushed appointments, no shortcuts in assessment.</p>
+      </div>
+      <div class="feature">
+        <div class="feature-num">— 02</div>
+        <h4>Modern Equipment</h4>
+        <p>Dermoscopy, digital imaging, and contemporary protocols for accurate diagnosis.</p>
+      </div>
+      <div class="feature">
+        <div class="feature-num">— 03</div>
+        <h4>Medical Expertise</h4>
+        <p>Evidence-based dermatology grounded in years of clinical experience.</p>
+      </div>
+      <div class="feature">
+        <div class="feature-num">— 04</div>
+        <h4>Patient-First Care</h4>
+        <p>Honest counsel and recommendations made with your long-term wellbeing in mind.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ REVIEWS ============ -->
+<section class="reviews" id="reviews">
+  <div class="wrap">
+    <div class="reviews-head reveal">
+      <span class="eyebrow">Patient Voices</span>
+      <h2>Trusted by patients across <em>Paris</em>.</h2>
+
+      <div class="rating-display">
+        <div class="rating-big">4.9</div>
+        <div class="rating-detail">
+          <div class="rating-stars">★ ★ ★ ★ ★</div>
+          <div class="rating-meta">Based on 14 Google Reviews</div>
+        </div>
+      </div>
+
+      <div class="rating-bars">
+        <div class="rating-row"><span>5★</span><div class="rating-bar"><div class="rating-bar-fill" style="width:93%"></div></div><span>13</span></div>
+        <div class="rating-row"><span>4★</span><div class="rating-bar"><div class="rating-bar-fill" style="width:0%"></div></div><span>0</span></div>
+        <div class="rating-row"><span>3★</span><div class="rating-bar"><div class="rating-bar-fill" style="width:7%"></div></div><span>1</span></div>
+        <div class="rating-row"><span>2★</span><div class="rating-bar"><div class="rating-bar-fill" style="width:0%"></div></div><span>0</span></div>
+        <div class="rating-row"><span>1★</span><div class="rating-bar"><div class="rating-bar-fill" style="width:0%"></div></div><span>0</span></div>
+      </div>
+    </div>
+
+    <div class="testimonials reveal">
+      <div class="testimonial">
+        <div class="testimonial-stars">★ ★ ★ ★ ★</div>
+        <p class="testimonial-text">Professional and attentive care from the first consultation. I felt genuinely listened to.</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">M</div>
+          <div>
+            <div class="testimonial-name">Marie L.</div>
+            <div class="testimonial-role">Patient · Paris</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial">
+        <div class="testimonial-stars">★ ★ ★ ★ ★</div>
+        <p class="testimonial-text">A very welcoming clinic with a warm, calming atmosphere. The kind of place you actually look forward to visiting.</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">A</div>
+          <div>
+            <div class="testimonial-name">Antoine D.</div>
+            <div class="testimonial-role">Patient · Paris</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonial">
+        <div class="testimonial-stars">★ ★ ★ ★ ★</div>
+        <p class="testimonial-text">Excellent dermatology consultation. Clear explanations, considered treatment, and follow-up that felt entirely personal.</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">S</div>
+          <div>
+            <div class="testimonial-name">Sophie R.</div>
+            <div class="testimonial-role">Patient · Paris</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ GALLERY ============ -->
+<section class="gallery">
+  <div class="wrap">
+    <div class="gallery-head reveal">
+      <div>
+        <span class="eyebrow">A Look Inside</span>
+        <h2 style="margin-top:24px">Our <em>cabinet</em> on Rue Saint-Georges.</h2>
+      </div>
+      <p>Designed to feel quiet and considered — a space where medicine is practiced without hurry, and patients are received as guests.</p>
+    </div>
+
+    <div class="gallery-grid reveal">
+      <!-- Item 1: Wide reception -->
+      <div class="gallery-item">
+        <svg viewBox="0 0 600 500" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+          <defs>
+            <linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3ede3"/><stop offset="1" stop-color="#d8cab0"/></linearGradient>
+          </defs>
+          <rect width="600" height="500" fill="url(#g1)"/>
+          <rect y="340" width="600" height="160" fill="#c9b89a" opacity="0.5"/>
+          <!-- Long counter -->
+          <rect x="100" y="280" width="400" height="80" fill="#fbf8f3"/>
+          <rect x="100" y="276" width="400" height="6" fill="#a98a4f" opacity="0.5"/>
+          <!-- Logo on wall -->
+          <circle cx="300" cy="160" r="40" fill="none" stroke="#1c3149" stroke-width="1.5"/>
+          <text x="300" y="170" text-anchor="middle" font-family="Cormorant Garamond, serif" font-style="italic" font-size="36" fill="#1c3149">D</text>
+          <!-- Pendant lights -->
+          <line x1="180" y1="0" x2="180" y2="60" stroke="#a98a4f" stroke-width="0.6"/>
+          <circle cx="180" cy="70" r="14" fill="#fbf8f3" stroke="#a98a4f" stroke-width="0.8"/>
+          <line x1="420" y1="0" x2="420" y2="60" stroke="#a98a4f" stroke-width="0.6"/>
+          <circle cx="420" cy="70" r="14" fill="#fbf8f3" stroke="#a98a4f" stroke-width="0.8"/>
+          <!-- Plants -->
+          <rect x="40" y="280" width="50" height="80" fill="#1c3149" opacity="0.85"/>
+          <path d="M 65 280 Q 50 240 60 200 Q 70 180 75 220 Q 80 260 70 280" fill="#2e4a6b"/>
+          <ellipse cx="55" cy="220" rx="8" ry="3" fill="#2e4a6b" transform="rotate(-30 55 220)"/>
+          <ellipse cx="80" cy="225" rx="8" ry="3" fill="#2e4a6b" transform="rotate(30 80 225)"/>
+          <rect x="510" y="280" width="50" height="80" fill="#1c3149" opacity="0.85"/>
+          <path d="M 535 280 Q 525 240 535 200 Q 545 180 550 220 Q 555 260 545 280" fill="#2e4a6b"/>
+        </svg>
+        <div class="gallery-caption">Reception &amp; entry</div>
+      </div>
+
+      <!-- Item 2: Consultation -->
+      <div class="gallery-item">
+        <svg viewBox="0 0 600 250" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+          <defs>
+            <linearGradient id="g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e6ecf2"/><stop offset="1" stop-color="#c9d2dc"/></linearGradient>
+          </defs>
+          <rect width="600" height="250" fill="url(#g2)"/>
+          <!-- Examination table -->
+          <rect x="80" y="160" width="280" height="60" rx="6" fill="#fbf8f3" stroke="#a98a4f" stroke-width="0.6"/>
+          <rect x="80" y="160" width="280" height="14" rx="3" fill="#2e4a6b" opacity="0.85"/>
+          <rect x="100" y="220" width="6" height="20" fill="#1a2230"/>
+          <rect x="334" y="220" width="6" height="20" fill="#1a2230"/>
+          <!-- Lamp arm -->
+          <circle cx="450" cy="180" r="8" fill="#1a2230"/>
+          <line x1="450" y1="180" x2="490" y2="120" stroke="#1a2230" stroke-width="3"/>
+          <line x1="490" y1="120" x2="540" y2="100" stroke="#1a2230" stroke-width="3"/>
+          <circle cx="540" cy="100" r="14" fill="#fbf8f3" stroke="#1a2230" stroke-width="2"/>
+          <!-- Window -->
+          <rect x="20" y="20" width="120" height="100" fill="#fbf8f3" opacity="0.7"/>
+          <line x1="80" y1="20" x2="80" y2="120" stroke="#a98a4f" stroke-width="0.5"/>
+        </svg>
+        <div class="gallery-caption">Consultation room</div>
+      </div>
+
+      <!-- Item 3: Detail -->
+      <div class="gallery-item">
+        <svg viewBox="0 0 250 250" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+          <rect width="250" height="250" fill="#1c3149"/>
+          <circle cx="125" cy="125" r="70" fill="none" stroke="#c2a672" stroke-width="0.8" opacity="0.6"/>
+          <circle cx="125" cy="125" r="50" fill="none" stroke="#c2a672" stroke-width="0.6" opacity="0.4"/>
+          <circle cx="125" cy="125" r="30" fill="none" stroke="#c2a672" stroke-width="0.5" opacity="0.3"/>
+          <text x="125" y="118" text-anchor="middle" font-family="Cormorant Garamond, serif" font-style="italic" font-size="32" fill="#fbf8f3">D</text>
+          <text x="125" y="148" text-anchor="middle" font-family="Inter, sans-serif" font-size="8" letter-spacing="3" fill="#c2a672">PARIS · 75009</text>
+        </svg>
+        <div class="gallery-caption">Identity</div>
+      </div>
+
+      <!-- Item 4: Skincare detail -->
+      <div class="gallery-item">
+        <svg viewBox="0 0 500 250" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+          <defs>
+            <linearGradient id="g4" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbf8f3"/><stop offset="1" stop-color="#e8dfd0"/></linearGradient>
+          </defs>
+          <rect width="500" height="250" fill="url(#g4)"/>
+          <rect y="180" width="500" height="70" fill="#d8cab0" opacity="0.4"/>
+          <!-- Bottles arranged -->
+          <rect x="80" y="80" width="40" height="100" rx="4" fill="#1c3149"/>
+          <rect x="78" y="68" width="44" height="16" rx="3" fill="#a98a4f"/>
+          <rect x="150" y="60" width="46" height="120" rx="4" fill="#fbf8f3" stroke="#d8cab0" stroke-width="1"/>
+          <rect x="148" y="46" width="50" height="18" rx="3" fill="#2e4a6b"/>
+          <rect x="220" y="100" width="38" height="80" rx="4" fill="#e6ecf2" stroke="#a98a4f" stroke-width="0.6"/>
+          <rect x="218" y="88" width="42" height="14" rx="3" fill="#a98a4f"/>
+          <rect x="285" y="70" width="42" height="110" rx="4" fill="#1a2230" opacity="0.9"/>
+          <rect x="283" y="58" width="46" height="16" rx="3" fill="#c2a672"/>
+          <rect x="355" y="90" width="36" height="90" rx="4" fill="#fbf8f3" stroke="#2e4a6b" stroke-width="0.8"/>
+          <ellipse cx="430" cy="180" rx="50" ry="8" fill="#a98a4f" opacity="0.3"/>
+          <circle cx="430" cy="155" r="22" fill="#e8dfd0" stroke="#a98a4f" stroke-width="0.6"/>
+        </svg>
+        <div class="gallery-caption">Treatments &amp; products</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="contact" id="contact">
+  <div class="wrap contact-grid">
+    <div class="contact-info reveal">
+      <span class="eyebrow">Visit the Cabinet</span>
+      <h2>A few steps from <em>Notre-Dame-de-Lorette</em>.</h2>
+      <p>The cabinet is located at the heart of the 9ᵉ arrondissement, in a quiet Haussmannian building on Rue Saint-Georges. Appointments are available during weekday hours.</p>
+
+      <div class="contact-details">
+        <div class="contact-item">
+          <div class="contact-icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </div>
+          <div>
+            <div class="contact-label">Address</div>
+            <div class="contact-value">47 Rue Saint-Georges<small>75009 Paris, France</small></div>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="contact-icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+          </div>
+          <div>
+            <div class="contact-label">Hours</div>
+            <div class="contact-value">Monday — Friday<small>By appointment only</small></div>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="contact-icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+          </div>
+          <div>
+            <div class="contact-label">Appointments</div>
+            <div class="contact-value">+33 1 · · · · · · · ·<small>Booking online or by telephone</small></div>
+          </div>
+        </div>
+
+        <div class="contact-item" style="border-bottom:none">
+          <div class="contact-icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg>
+          </div>
+          <div>
+            <div class="contact-label">Métro</div>
+            <div class="contact-value">Saint-Georges (12) · Notre-Dame-de-Lorette (12)<small>Lines 12, 7 nearby</small></div>
+          </div>
+        </div>
+      </div>
+
+      <a class="btn btn-primary" href="#">Book Online <span class="arrow">→</span></a>
+    </div>
+
+    <div class="map-wrap reveal">
+      <iframe
+        src="https://www.google.com/maps?q=47+Rue+Saint-Georges,+75009+Paris,+France&output=embed"
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        title="Cabinet Dermatologie Saint Georges location">
+      </iframe>
+      <div class="map-overlay">
+        <div class="map-overlay-title">Cabinet Dermatologie Saint Georges</div>
+        <div class="map-overlay-addr">47 Rue Saint-Georges, 75009 Paris</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ APPOINTMENT CTA ============ -->
+<section class="cta-section">
+  <div class="wrap cta-inner reveal">
+    <span class="eyebrow">Book Your Visit</span>
+    <h2>Professional <em>skin care</em> starts here.</h2>
+    <p>Reserve a consultation at Cabinet Dermatologie Saint Georges. We will be in touch shortly to confirm your appointment time.</p>
+    <div class="cta-buttons">
+      <a class="btn btn-gold" href="#">Book an Appointment <span class="arrow">→</span></a>
+      <a class="btn btn-outline" href="#contact">Contact the Cabinet</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="#" class="logo">
+          <div class="logo-mark">D</div>
+          <div class="logo-text">
+            Cabinet Saint Georges
+            <small style="color:var(--gold-soft)">Dermatologie · Paris</small>
+          </div>
+        </a>
+        <p>Personalized dermatological care in the 9ᵉ arrondissement. Modern medical expertise, delivered with discretion.</p>
+      </div>
+
+      <div>
+        <h5>The Practice</h5>
+        <ul>
+          <li><a href="#about">About the cabinet</a></li>
+          <li><a href="#approach">Our approach</a></li>
+          <li><a href="#reviews">Patient voices</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h5>Services</h5>
+        <ul>
+          <li><a href="#services">General dermatology</a></li>
+          <li><a href="#services">Skin examinations</a></li>
+          <li><a href="#services">Cosmetic dermatology</a></li>
+          <li><a href="#services">Acne treatment</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h5>Contact</h5>
+        <ul>
+          <li>47 Rue Saint-Georges</li>
+          <li>75009 Paris, France</li>
+          <li><a href="#contact">Book appointment</a></li>
+          <li><a href="https://www.google.com/maps/place/Cabinet+Dermatologie+Saint+Georges">Find us on Maps</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div>© <span id="yr"></span> Cabinet Dermatologie Saint Georges. All rights reserved.</div>
+      <div><em>Conçu à Paris</em> · Mentions légales · Politique de confidentialité</div>
+    </div>
+  </div>
+</footer>
+
+<script>
+// Nav scroll state
+const nav = document.getElementById('nav');
+window.addEventListener('scroll', () => {
+  nav.classList.toggle('scrolled', window.scrollY > 30);
+});
+
+// Reveal on scroll
+const io = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      e.target.classList.add('in');
+      io.unobserve(e.target);
+    }
+  });
+}, { threshold: 0.12, rootMargin: '0px 0px -60px 0px' });
+
+document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+// Year
+document.getElementById('yr').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
